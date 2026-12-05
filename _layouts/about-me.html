@@ -88,7 +88,13 @@ layout: default
       <h6><a href="https://www.google.com/maps/search/?api=1&query={{ site.author_location }}" class="social-link"><i class="fas fa-map-marker-alt"></i> {{ site.author_location }}</a></h6>
       {% endif %} {% if site.author_email %}
       <h6><a href="mailto:{{ site.author_email }}"><i class="fas fa-envelope" class="social-link"></i> {{ site.author_email }}</a></h6>
-      {% endif %} {% if site.author_website_url %}
+      {% endif %} {% if site.author_scholar_url %}
+      <h6><a href="{{ site.author_scholar_url }}"><i class="fas fa-graduation-cap"></i> Google Scholar</a></h6>
+      {% endif %} {% if site.author_orcid_url %}
+      <h6><a href="{{ site.author_orcid_url }}"><i class="fas fa-id-badge"></i> ORCID</a></h6>
+      {% endif %}
+      <h6><a href="{{site.url}}{{site.baseurl}}/assets/img/Srijita_CV.pdf"><i class="fas fa-file-pdf"></i> CV</a></h6>
+      {% if site.author_website_url %}
       <h6><a href="{{ site.author_website_url }}"><i class="fas fa-link" class="social-link"></i> {{ site.author_website_url }}</a></h6>
       {% endif %}
     </div>
@@ -120,6 +126,7 @@ layout: default
       {% for project in site.author_project_details %} {% if project.visibility
       == true %}
       <div class="row" id="project-card">
+        {% if project.project_thumbnail %}
         <div class="col-md-6">
           <img
             src="{{site.url}}{{site.baseurl}}/assets/img/{{project.project_thumbnail}}"
@@ -127,6 +134,9 @@ layout: default
           />
         </div>
         <div class="col-md-4 center">
+        {% else %}
+        <div class="col-md-10 center">
+        {% endif %}
           <h4 class="experience-title">{{ project.project_title }}</h4>
           <h6 class="experience-info">{{ project.project_info}}</h6>
           <p class="experience-desc">{{ project.project_description }}</p>
@@ -142,16 +152,18 @@ layout: default
     </div>
     {% endif %} {% if site.show_author_work_experiences == true %}
     <div class="card">
-      <h1 class="card-title">Work Experience</h1>
+      <h1 class="card-title">Research, Teaching &amp; Mentoring</h1>
       <br />
       {% for exp in site.author_work_experiences %} {% if exp.visibility == true
       %}
       <div class="row">
         <div class="col-md-2">
+          {% if exp.company_logo %}
           <img
             src="{{site.url}}{{site.baseurl}}/assets/img/{{ exp.company_logo }}"
             class="company-logo"
           />
+          {% endif %}
         </div>
         <div class="col-md-6">
           <h4 class="experience-title">{{ exp.designation }}</h4>
