@@ -9,9 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>Psychological &amp; Brain Sciences</p>
-    <p>UC Santa Barbara</p>
-    <p>Santa Barbara, CA</p>
+    <p>Psychological &amp; Brain Sciences<br>UC Santa Barbara</p>
 
 selected_papers: true
 social: true
