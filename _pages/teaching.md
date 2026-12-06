@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: Teaching
+title: Teaching & Mentoring
 description: Teaching, mentoring and outreach.
 nav: true
 nav_order: 4
