@@ -7,7 +7,7 @@ importance: 6
 category: earlier work
 ---
 
-For my Master's thesis with Prof. Koel Das (IISER Kolkata), I used psychophysics and EEG to study how exposure to masked faces during COVID-19 affected face recognition, finding a benefit for personally familiar but not famous faces. Presented at the Vision Sciences Society Annual Meeting (May 2022).
+For my Master's thesis with Prof. Koel Das (IISER Kolkata), I used psychophysics and EEG to study how exposure to masked faces during COVID-19 affected face recognition, finding a benefit for personally familiar but not famous faces. Presented as a poster at the Vision Sciences Society Annual Meeting (May 2022; [abstract](https://doi.org/10.1167/jov.22.14.3243)).
 
 With S. Das and K. Das. [Paper (Frontiers in Psychology, 2026)](https://doi.org/10.3389/fpsyg.2026.1671509) · [Code and data (Zenodo)](https://doi.org/10.5281/zenodo.15765139)
 
