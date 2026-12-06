@@ -1,7 +1,7 @@
 title: Srijita Karmakar
 subtitle:  "sometimes what's real is something you can't see"
 description: >- # this means to ignore newlines until "baseurl:"
-  PhD student at VIU Lab, UC Santa Barbara
+  PhD student at the VIU Lab, UC Santa Barbara, studying how humans and AI models follow gaze
 url: "" # the base hostname & protocol for your site, e.g. https://example.github.io
 baseurl: "" # the subpath of your site, e.g. /blog
 
@@ -38,7 +38,7 @@ author_work_experiences:
               company_logo: ucsb.png
               company_url: https://viu.psych.ucsb.edu/
               designation: Research Mentor (2022–present)
-              description: <b>Bridge Scholars Program</b> (2025–2026) — supervised two undergraduate scholars in eye-tracking methods, data analysis, and human–AI model comparisons, in a program supporting first-generation and historically underrepresented students. <b>Senior thesis</b> (2024–2025) — supervised a senior thesis on gaze-cue perception with and without contextual information in humans and vision-language models; the student presented the work at URCA and was admitted to the Master of Social Welfare program at UCLA. <b>PSY99/199 research assistants</b> (2022–present) — mentor and train 4–12 undergraduates per quarter in psychophysics, eye-tracking, and EEG data collection, teach MATLAB/Python programming, and lead coding and journal discussions; mentees have gone on to research fellowships (CIRM COMPASS) and awards (Thomas Moore Storke Award for Excellence).
+              description: <b>Bridge Scholars Program</b> (2025–2026) — supervised two undergraduate scholars in eye-tracking methods, data analysis, and human–AI model comparisons, in a program supporting first-generation and historically underrepresented students.<br><br><b>Senior thesis</b> (2024–2025) — supervised a senior thesis on gaze-cue perception with and without contextual information in humans and vision-language models; the student presented the work at URCA and was admitted to the Master of Social Welfare program at UCLA.<br><br><b>PSY99/199 research assistants</b> (2022–present) — mentor and train 4–12 undergraduates per quarter in psychophysics, eye-tracking, and EEG data collection, teach MATLAB/Python programming, and lead coding and journal discussions; mentees have gone on to research fellowships (CIRM COMPASS) and awards (Thomas Moore Storke Award for Excellence).
               visibility: true
             - company_name: Psychological and Brain Sciences, University of California, Santa Barbara
               company_logo: ucsb.png
