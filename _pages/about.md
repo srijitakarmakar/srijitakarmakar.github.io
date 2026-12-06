@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: PhD student, <a href='https://viu.psych.ucsb.edu/'>Vision and Image Understanding Lab</a>, University of California, Santa Barbara
+subtitle: <a href='https://viu.psych.ucsb.edu/'>VIU Lab</a>, UCSB
 
 profile:
   align: right

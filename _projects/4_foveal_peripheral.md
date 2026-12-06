@@ -9,4 +9,4 @@ category: human vision
 
 I used eye tracking and reverse correlation to study how information from the fovea and the periphery is integrated over time during gaze following, and how it supports anticipatory orienting of covert attention.
 
-With M. P. Eckstein. Posters at the Vision Sciences Society Annual Meeting ([2024 abstract](https://doi.org/10.1167/jov.24.10.751), [2025 abstract](https://doi.org/10.1167/jov.25.9.2034)) and the Gordon Research Conference on Eye Movements (July 2025).
+With Miguel Eckstein. Posters at the Vision Sciences Society Annual Meeting ([2024 abstract](https://doi.org/10.1167/jov.24.10.751), [2025 abstract](https://doi.org/10.1167/jov.25.9.2034)) and the Gordon Research Conference on Eye Movements (July 2025).
