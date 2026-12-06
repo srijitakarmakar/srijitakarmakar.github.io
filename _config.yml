@@ -392,6 +392,7 @@ filtered_bibtex_keywords:
     bibtex_show,
     blog,
     code,
+    data,
     dimensions,
     eprint,
     google_scholar_id,
