@@ -81,9 +81,10 @@ author_project_details:
                 project_url: https://arxiv.org/abs/2612.04780
                 project_url_label: arXiv preprint
                 visibility: true
-              - project_title: "IRIS: Intent Resolution via Inference-time Saccades for Open-ended VQA"
+              - project_thumbnail: iris.png
+                project_title: "IRIS: Intent Resolution via Inference-time Saccades for Open-ended VQA"
                 project_info: Preprint (2026), with P. Madinei (equal contribution), R. Cohen Hoffing, F. Gervits, and M. P. Eckstein
-                project_description: A training-free approach that uses a person's eye movements in real time to resolve ambiguous questions to large vision-language models. Fixations made around the time people start asking their question more than double accuracy on ambiguous questions (35.2% to 77.2%) without hurting unambiguous ones. Code on <a href="https://github.com/pmadinei/IRIS-Study">GitHub</a>.
+                project_description: A training-free approach that uses a person's eye movements in real time to resolve ambiguous questions to large vision-language models. Fixations made around the time people start asking their question more than double accuracy on ambiguous questions (35.2% to 77.2%) without hurting unambiguous ones. Code on <a href="https://github.com/pmadinei/IRIS-Study">GitHub</a>. <small>(Figure from the paper, CC BY 4.0.)</small>
                 project_url: https://arxiv.org/abs/2602.16138
                 project_url_label: arXiv preprint
                 visibility: true
@@ -108,30 +109,11 @@ author_project_details:
                 project_url: https://doi.org/10.1117/1.JMI.11.4.045501
                 project_url_label: Paper (Journal of Medical Imaging)
                 visibility: true
-              - project_thumbnail: kd.png
+              - project_thumbnail: maskedfaces.jpg
                 project_title: Effect of Visual Experience with Face Masks on Face Perception during COVID-19
                 project_info: Frontiers in Psychology (2026), with S. Das and K. Das
-                project_description: For my Master's thesis with Prof. Koel Das (Dept. of Mathematics and Statistics, IISER Kolkata), I used psychophysics and EEG to study how extensive exposure to masked faces during COVID-19 affected face recognition, finding a benefit for personally familiar but not famous faces. I presented this work at the Vision Sciences Society Annual Meeting (May 2022). Code, behavioral data, and raw EEG data are on <a href="https://doi.org/10.5281/zenodo.15765139">Zenodo</a>.
+                project_description: For my Master's thesis with Prof. Koel Das (Dept. of Mathematics and Statistics, IISER Kolkata), I used psychophysics and EEG to study how extensive exposure to masked faces during COVID-19 affected face recognition, finding a benefit for personally familiar but not famous faces. I presented this work at the Vision Sciences Society Annual Meeting (May 2022). Code, behavioral data, and raw EEG data are on <a href="https://doi.org/10.5281/zenodo.15765139">Zenodo</a>. <small>(Figure from the paper, CC BY 4.0.)</small>
                 project_url: https://doi.org/10.3389/fpsyg.2026.1671509
-                project_url_label: Paper (Frontiers in Psychology)
-                visibility: true
-              - project_thumbnail: nma.png
-                project_title: Reward and Emotion Interaction - An fMRI Data Analysis Project
-                project_description: In the summer of 2022, I was part of a team at the Neuromatch Academy program who worked to explore a link between reward processing and emotion using the HCP fMRI dataset.
-                project_url: https://docs.google.com/presentation/d/1HxTTPJLCty0zqCUq8xyeXwzgsiJ4ygy7LHVWC1x8uSs/edit?usp=sharing
-                project_url_label: Slides
-                visibility: true
-              - project_thumbnail: ma1.png
-                project_title: Machine Learning and Network Analysis (MA4207 Machine Learning Course Project)
-                project_description: In 2021, for a course project, I was part of a team where we used a random forest classifier and PCA to extract meaningful information from a pre-recorded dataset.
-                project_url: https://www.overleaf.com/read/vhszkddmvqpx#156fda
-                project_url_label: Report
-                visibility: true
-              - project_thumbnail: langur.png
-                project_title: Feeding Preference of Free-Ranging Gray Langurs in an Urban Context
-                project_info: Frontiers in Psychology (2021); Animal Cognition (2025)
-                project_description: In the summer of 2019, I was part of a team that explored the adaptive feeding behavior of primates in an urbanized setting under the guidance of Dr. Manabi Paul (publication linked below). A follow-up study on how urban langurs solicit food from humans was published in <a href="https://doi.org/10.1007/s10071-024-01925-y">Animal Cognition (2025)</a>.
-                project_url: https://doi.org/10.3389/fpsyg.2021.649027
                 project_url_label: Paper (Frontiers in Psychology)
                 visibility: true
               - project_thumbnail: mp.png
