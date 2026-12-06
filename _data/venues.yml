@@ -1,0 +1,19 @@
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
+
+"JOV":
+  url: https://jov.arvojournals.org/
+  color: "#2a6f97"
+
+"Front. Psychol.":
+  url: https://www.frontiersin.org/journals/psychology
+  color: "#e0702b"
+
+"JMI":
+  url: https://www.spiedigitallibrary.org/journals/journal-of-medical-imaging
+  color: "#4a7c59"
+
+"Anim. Cogn.":
+  url: https://link.springer.com/journal/10071
+  color: "#7a5c99"

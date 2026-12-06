@@ -1,0 +1,5 @@
+# The CV page embeds assets/pdf/Srijita_CV.pdf; this data file is intentionally minimal.
+cv:
+  name: Srijita Karmakar
+  email: srijita@ucsb.edu
+  sections: {}

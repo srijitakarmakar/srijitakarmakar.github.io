@@ -1,0 +1,121 @@
+---
+---
+
+@article{karmakar2026handbias,
+  abbr         = {arXiv},
+  bibtex_show  = {true},
+  title        = {Models, but Not Humans, Show a Hand Bias in Gaze Target Estimation},
+  author       = {Karmakar, Srijita and Wen, Z. and Eckstein, Miguel P.},
+  journal      = {arXiv preprint arXiv:2612.04780},
+  year         = {2026},
+  month        = {Dec},
+  doi          = {10.48550/arXiv.2612.04780},
+  arxiv        = {2612.04780},
+  code         = {https://github.com/srijitakarmakar/hand-bias-gaze},
+  website      = {https://doi.org/10.5281/zenodo.24840241},
+  preview      = {handbias.png},
+  additional_info = {. Under review},
+  abstract     = {Gaze target estimation predicts where a person in an image is looking. Existing models are trained and evaluated on natural images wherein people's hands often touch or hold their gaze targets. We reveal that many of these models predict the person's hand rather than the true gaze target, whether or not the hand holds an object, a bias human observers do not share. Using a controlled set of 52 photographs of real scenes that separate the hand from the gaze target by construction, we compare ten models across dedicated gaze target estimation architectures and general-purpose vision-language models, against 225 human observers. Humans chose the hand in only 0.7% of the photographs they judged (5,850 judgments), whereas models chose it in up to 63% of photographs. Digitally removing the hand reduced hand predictions by 13 to 31 percentage points in six of the ten models, and every gaze target estimation model placed less of its heatmap on the hand, even when the hand held nothing. The hand itself thus attracts these predictions. Using over 5,600 controlled image manipulations, we show that a hand moved into the scene pulls every gaze target estimation model's prediction, increasingly as it enters the person's line of sight, and that seven of eight models prefer hands over equally salient objects. Removing the training images whose gaze target is in or near the hand reduces the hand bias of Gaze-LLE from 63% to 38% at little cost to benchmark accuracy, and that of a second architecture, ViTGaze, from 40% to 19%, whereas removing as many random images does not. Accuracy on the GazeFollow benchmark is not significantly correlated with this bias on our controlled dataset. Our dataset and counterfactual manipulations provide a direct test of this bias that standard benchmarks miss.},
+  selected     = {true}
+}
+
+@article{madinei2026iris,
+  abbr         = {arXiv},
+  bibtex_show  = {true},
+  title        = {IRIS: Intent Resolution via Inference-time Saccades for Open-Ended VQA in Large Vision-Language Models},
+  author       = {Madinei*, P. and Karmakar*, Srijita and Cohen Hoffing, R. and Gervits, F. and Eckstein, Miguel P.},
+  journal      = {arXiv preprint arXiv:2602.16138},
+  year         = {2026},
+  month        = {Feb},
+  doi          = {10.48550/arXiv.2602.16138},
+  arxiv        = {2602.16138},
+  code         = {https://github.com/pmadinei/IRIS-Study},
+  preview      = {iris.png},
+  additional_info = {. * Equal contribution. Under review},
+  abstract     = {We introduce IRIS (Intent Resolution via Inference-time Saccades), a novel training-free approach that uses eye-tracking data in real-time to resolve ambiguity in open-ended VQA. Through a comprehensive user study with 500 unique image-question pairs, we demonstrate that fixations closest to the time participants start verbally asking their questions are the most informative for disambiguation in Large VLMs, more than doubling the accuracy of responses on ambiguous questions (from 35.2% to 77.2%) while maintaining performance on unambiguous queries. We evaluate our approach across state-of-the-art VLMs, showing consistent improvements when gaze data is incorporated in ambiguous image-question pairs, regardless of architectural differences. We release a new benchmark dataset to use eye movement data for disambiguated VQA, a novel real-time interactive protocol, and an evaluation suite.},
+  selected     = {true}
+}
+
+@article{karmakar2026masks,
+  abbr         = {Front. Psychol.},
+  bibtex_show  = {true},
+  title        = {Visual exposure to masked faces benefits personally familiar but not famous face recognition},
+  author       = {Karmakar, Srijita and Das, S. and Das, Koel},
+  journal      = {Frontiers in Psychology},
+  volume       = {17},
+  pages        = {1671509},
+  year         = {2026},
+  month        = {Apr},
+  doi          = {10.3389/fpsyg.2026.1671509},
+  html         = {https://doi.org/10.3389/fpsyg.2026.1671509},
+  code         = {https://doi.org/10.5281/zenodo.15765139},
+  preview      = {maskedfaces.jpg},
+  abstract     = {The introduction of face masks during the recent COVID-19 pandemic presented a potential challenge for human face perception and recognition. Our exploratory study investigates the effect of face masks in face recognition by probing the neuropsychological mechanisms of the same. We also aim to explicate the effect of general exposure to masked faces and visual experience with specific masked faces of personally familiar individuals on face recognition ability. Participants detected personally familiar, famous, and unfamiliar Indian faces in masked and unmasked conditions in a 2-back test. Statistical analyses revealed significant main effects of familiarity and mask conditions on performance accuracy and reaction time (RT). The highest performance accuracy in correctly detecting the target face was observed for familiar and unmasked faces, and the lowest for unfamiliar and masked ones. Notably, RTs were not different between unmasked and masked personally familiar faces, while masked famous faces elicited significantly greater RT than their unmasked counterpart. EEG analysis was consistent with behavioral results. Specifically, we show neural evidence for increased effort in processing masked famous faces that is similar to that for masked unfamiliar faces, but absent for masked familiar faces. This increased effort to process masked faces of unfamiliar or famous individuals is suggestive of a beneficial effect of visual exposure to, and experience with, specific masked faces. In sum, our study presents behavioral and neural evidence that personal familiarity with masked faces aids perceptual learning and eventual recognition, and this learning does not generalize to otherwise well-known faces.}
+}
+
+@article{karmakar2025gazefollowing,
+  abbr         = {JOV},
+  bibtex_show  = {true},
+  title        = {The psychophysics of dynamic gaze-following saccades during search},
+  author       = {Karmakar, Srijita and Eckstein, Miguel P.},
+  journal      = {Journal of Vision},
+  volume       = {25},
+  number       = {14},
+  pages        = {14},
+  year         = {2025},
+  month        = {Dec},
+  doi          = {10.1167/jov.25.14.14},
+  html         = {https://doi.org/10.1167/jov.25.14.14},
+  preview      = {gaze_saccades.png},
+  abstract     = {The ability to quickly and precisely follow another person's gaze reflects critical evolutionary mechanisms underlying social interactions, such as attention modulation and the prediction of others' future actions. Recent studies show that observers use another person's gaze direction and peripheral scene information to make anticipatory saccades toward the gaze goal. However, it remains unclear how these eye movements are influenced by complex features of natural scenes, such as a foveal gazer, multiple peripheral gaze goals, and the relative distance between gazer and goal. We presented dynamic stimuli (videos) of real-world scenes with or without a gazer shifting their head to gaze at other individuals (gaze goals). Participants were instructed to search for a specific target individual in the videos while their eye movements were recorded. We measured the accuracy of the first saccade in locating the gaze goal. First, we found that the absence of a foveal gazer significantly increased saccade error, but only when the goal was at least approximately 9 degrees of visual angle from the initial fixation. First saccade amplitude and onset latency were higher in the gazer-present condition. Second, when there were multiple potential gaze goals in the periphery, the first saccade was directed to the individual closer to the initial fixation (gazer) location. Finally, the presence of multiple peripheral gaze goals shortened saccade latencies and increased the frequency of anticipatory saccades made before the gazer completed their head movement. These findings extend our understanding of gaze following in complex, naturalistic scenes and inform theories of attention and real-world decision-making.},
+  selected     = {true}
+}
+
+@article{dasgupta2025langurs,
+  abbr         = {Anim. Cogn.},
+  bibtex_show  = {true},
+  title        = {Decoding food solicitation techniques applied by free-ranging Hanuman langurs residing in an urban habitat},
+  author       = {Dasgupta, D. and Banerjee, A. and Dutta, A. and Mitra, S. and Banerjee, D. and Karar, R. and Karmakar, Srijita and Bhattacharya, A. and Ghosh, S. and Bhattacharjee, P. and Paul, M.},
+  journal      = {Animal Cognition},
+  volume       = {28},
+  number       = {1},
+  pages        = {25},
+  year         = {2025},
+  month        = {Mar},
+  doi          = {10.1007/s10071-024-01925-y},
+  html         = {https://doi.org/10.1007/s10071-024-01925-y},
+  abstract     = {Urbanization has drastically altered natural habitats, forcing non-human primates (NHPs) to adapt to human-modified environments. This study examines one such adaptation undertaken by free-ranging Hanuman langurs residing in Dakshineswar, a temple area and a tourist hub in West Bengal. Our observations reveal that they have come up with solicitation behaviors resembling human begging wherein they ask for food from nearby humans using various gestures. Notably, we identified seven distinct 'begging' gestures, with those involving embracing human legs and pulling their clothes having strong correlation with successful outcome. Moreover, adult female langurs predominantly initiate such gestures, with successful solicitation events peaking during evening sessions. The findings underscore langurs' adaptive capacity to exploit anthropogenic resources, where they have started to associate human beings as their food source. This study sheds light on primate behavior in urban landscapes, adding further evidence to the complex dynamics of human-monkey interactions.}
+}
+
+@article{klein2024cade,
+  abbr         = {JMI},
+  bibtex_show  = {true},
+  title        = {Greater benefits of deep learning-based computer-aided detection systems for finding small signals in 3D volumetric medical images},
+  author       = {Klein, D. S. and Karmakar, Srijita and Jonnalagadda, A. and Abbey, C. K. and Eckstein, Miguel P.},
+  journal      = {Journal of Medical Imaging},
+  volume       = {11},
+  number       = {4},
+  pages        = {045501},
+  year         = {2024},
+  month        = {Jul},
+  doi          = {10.1117/1.JMI.11.4.045501},
+  html         = {https://doi.org/10.1117/1.JMI.11.4.045501},
+  preview      = {cade.png},
+  abstract     = {Purpose: Radiologists are tasked with visually scrutinizing large amounts of data produced by 3D volumetric imaging modalities. Small signals can go unnoticed during the 3D search because they are hard to detect in the visual periphery. Recent advances in machine learning and computer vision have led to effective computer-aided detection (CADe) support systems with the potential to mitigate perceptual errors. Approach: Sixteen nonexpert observers searched through digital breast tomosynthesis (DBT) phantoms and single cross-sectional slices of the DBT phantoms. The 3D/2D searches occurred with and without a convolutional neural network (CNN)-based CADe support system. The model provided observers with bounding boxes superimposed on the image stimuli while they looked for a small microcalcification signal and a large mass signal. Eye gaze positions were recorded and correlated with changes in the area under the ROC curve (AUC). Results: The CNN-CADe improved the 3D search for the small microcalcification signal and the 2D search for the large mass signal. The CNN-CADe benefit in 3D for the small signal was markedly greater than in 2D. Analysis of individual differences suggests that those who explored the least with eye movements benefited the most from the CNN-CADe. However, for the large signal, the 2D benefit was not significantly greater than the 3D benefit. Conclusion: The CNN-CADe brings unique performance benefits to the 3D (versus 2D) search of small signals by reducing errors caused by the underexploration of the volumetric data.}
+}
+
+@article{dasgupta2021langurs,
+  abbr         = {Front. Psychol.},
+  bibtex_show  = {true},
+  title        = {Altered food habits? Understanding the feeding preference of free-ranging gray langurs within an urban settlement},
+  author       = {Dasgupta, D. and Banerjee, A. and Karar, R. and Banerjee, D. and Mitra, S. and Sardar, P. and Karmakar, Srijita and Bhattacharya, A. and Ghosh, S. and Bhattacharjee, P. and Paul, M.},
+  journal      = {Frontiers in Psychology},
+  volume       = {12},
+  pages        = {649027},
+  year         = {2021},
+  month        = {Apr},
+  doi          = {10.3389/fpsyg.2021.649027},
+  html         = {https://doi.org/10.3389/fpsyg.2021.649027},
+  preview      = {langur.png},
+  abstract     = {Urbanization affects concurrent human-animal interactions as a result of altered resource availability and land use pattern, which leads to considerable ecological consequences. While some animals have lost their habitat due to urban encroachment, few of them managed to survive within the urban ecosystem by altering their natural behavioral patterns. The feeding repertoire of folivorous colobines, such as gray langur, largely consists of plant parts. However, these free-ranging langurs tend to be attuned to the processed high-calorie food sources to attain maximum benefits within the concrete jungle having insignificant greenery. Therefore, besides understanding their population dynamics, the effective management of these urbanized, free-ranging, non-human primate populations also depends on their altered feeding habits. Here, we have used a field-based experimental setup that allows gray langurs to choose between processed and unprocessed food options, being independent of any inter-specific conflicts over resources due to food scarcity. The multinomial logit model reveals the choice-based decision-making of these free-ranging gray langurs in an urban settlement of West Bengal, India, where they have not only learned to recognize the human-provisioned processed food items as an alternative food source but also shown a keen interest in it. However, such a mismatch between the generalized feeding behavior of folivorous colobines and their specialized gut physiology reminds us of Liem's paradox and demands considerable scientific attention. While urbanization imposes tremendous survival challenges to these animals, it also opens up for various alternative options for surviving in close proximity to humans which is reflected in this study, and could guide us for the establishment of a sustainable urban ecosystem in the future.}
+}
