@@ -79,57 +79,82 @@ author_project_details:
                 project_info: Preprint (2026), with Z. Wen and M. P. Eckstein
                 project_description: Gaze target estimation models often predict the gazer's hand rather than the true gaze target; human observers almost never do (0.7% of photographs, versus up to 63% for models). Controlled image manipulations show that the hand itself attracts the predictions, and retraining without hand-target training images reduces the bias. Code and human data are on <a href="https://github.com/srijitakarmakar/hand-bias-gaze">GitHub</a> and <a href="https://doi.org/10.5281/zenodo.24840241">Zenodo</a>.
                 project_url: https://arxiv.org/abs/2612.04780
+                project_url_label: arXiv preprint
                 visibility: true
               - project_title: "IRIS: Intent Resolution via Inference-time Saccades for Open-ended VQA"
                 project_info: Preprint (2026), with P. Madinei (equal contribution), R. Cohen Hoffing, F. Gervits, and M. P. Eckstein
                 project_description: A training-free approach that uses a person's eye movements in real time to resolve ambiguous questions to large vision-language models. Fixations made around the time people start asking their question more than double accuracy on ambiguous questions (35.2% to 77.2%) without hurting unambiguous ones. Code on <a href="https://github.com/pmadinei/IRIS-Study">GitHub</a>.
                 project_url: https://arxiv.org/abs/2602.16138
+                project_url_label: arXiv preprint
                 visibility: true
               - project_thumbnail: gaze2.png
                 project_title: The Psychophysics of Dynamic Gaze-Following Saccades During Search
                 project_info: Journal of Vision (2025), with M. P. Eckstein
                 project_description: Using eye tracking with dynamic, naturalistic stimuli, I investigated the perceptual mechanisms that guide gaze-following behavior during search. I presented this work as a talk at the Gordon Research Seminar on Eye Movements and as a poster at the Gordon Research Conference on Eye Movements (July 2023), and at our department Minicon for second-year graduate students (May 2024, <a href="https://www.youtube.com/live/GdxziXtdyxM?si=j0AcKfSFPjTmZD7A">recording</a>).
                 project_url: https://doi.org/10.1167/jov.25.14.14
+                project_url_label: Paper (Journal of Vision)
                 visibility: true
               - project_thumbnail: gazesimple.png
                 project_title: Foveal and Peripheral Information in Dynamic Gaze Cueing
                 project_info: Vision Sciences Society 2024 and 2025; Gordon Research Conference 2025
                 project_description: I used eye tracking and reverse correlation to study how information from the fovea and the periphery is integrated over time during gaze following, and how it supports anticipatory orienting of covert attention. Presented as posters at the Vision Sciences Society Annual Meeting (May 2024, abstract linked below; <a href="https://doi.org/10.1167/jov.25.9.2034">May 2025</a>) and the Gordon Research Conference on Eye Movements (July 2025).
                 project_url: https://doi.org/10.1167/jov.24.10.751
+                project_url_label: VSS 2024 abstract
                 visibility: true
               - project_thumbnail: devi.png
                 project_title: Investigating the Benefit of Deep-Learning Based Algorithms in Medical Image Analysis
                 project_info: Journal of Medical Imaging (2024)
                 project_description: I worked with Dr. Devi Klein under the supervision of Prof. Miguel Eckstein to delineate the advantages and disadvantages of using CNN-based computer-aided detection tools for finding small signals in 3D medical images such as CT scans (publication linked below).
                 project_url: https://doi.org/10.1117/1.JMI.11.4.045501
+                project_url_label: Paper (Journal of Medical Imaging)
                 visibility: true
               - project_thumbnail: kd.png
                 project_title: Effect of Visual Experience with Face Masks on Face Perception during COVID-19
                 project_info: Frontiers in Psychology (2026), with S. Das and K. Das
                 project_description: For my Master's thesis with Prof. Koel Das (Dept. of Mathematics and Statistics, IISER Kolkata), I used psychophysics and EEG to study how extensive exposure to masked faces during COVID-19 affected face recognition, finding a benefit for personally familiar but not famous faces. I presented this work at the Vision Sciences Society Annual Meeting (May 2022). Code, behavioral data, and raw EEG data are on <a href="https://doi.org/10.5281/zenodo.15765139">Zenodo</a>.
                 project_url: https://doi.org/10.3389/fpsyg.2026.1671509
+                project_url_label: Paper (Frontiers in Psychology)
                 visibility: true
               - project_thumbnail: nma.png
                 project_title: Reward and Emotion Interaction - An fMRI Data Analysis Project
                 project_description: In the summer of 2022, I was part of a team at the Neuromatch Academy program who worked to explore a link between reward processing and emotion using the HCP fMRI dataset.
                 project_url: https://docs.google.com/presentation/d/1HxTTPJLCty0zqCUq8xyeXwzgsiJ4ygy7LHVWC1x8uSs/edit?usp=sharing
+                project_url_label: Slides
                 visibility: true
               - project_thumbnail: ma1.png
                 project_title: Machine Learning and Network Analysis (MA4207 Machine Learning Course Project)
                 project_description: In 2021, for a course project, I was part of a team where we used a random forest classifier and PCA to extract meaningful information from a pre-recorded dataset.
                 project_url: https://www.overleaf.com/read/vhszkddmvqpx#156fda
+                project_url_label: Report
                 visibility: true
               - project_thumbnail: langur.png
                 project_title: Feeding Preference of Free-Ranging Gray Langurs in an Urban Context
                 project_info: Frontiers in Psychology (2021); Animal Cognition (2025)
                 project_description: In the summer of 2019, I was part of a team that explored the adaptive feeding behavior of primates in an urbanized setting under the guidance of Dr. Manabi Paul (publication linked below). A follow-up study on how urban langurs solicit food from humans was published in <a href="https://doi.org/10.1007/s10071-024-01925-y">Animal Cognition (2025)</a>.
                 project_url: https://doi.org/10.3389/fpsyg.2021.649027
+                project_url_label: Paper (Frontiers in Psychology)
                 visibility: true
               - project_thumbnail: mp.png
                 project_title: Effect of Medicinal Drugs on Drosophila (wild-type and mutated)
                 project_description: Summer 2018, I investigated whether medicinal drugs can rescue certain mutated fly lines, under the supervision of Dr. Mohit Prasad. Dept. of Biological Sciences, IISER Kolkata.
                 #project_url: https://github.com/VihaanAkshaay/Project_RoboND_Follow-Me
                 visibility: false
+
+
+# Publications (shown on the About page)
+author_publications_note: "<sup>*</sup> Equal contribution"
+author_publications:
+  - heading: Preprints
+    items:
+      - '<b>Karmakar, S.</b>, Wen, Z., &amp; Eckstein, M. P. (2026). Models, but not humans, show a hand bias in gaze target estimation. <i>arXiv</i>. <a href="https://arxiv.org/abs/2612.04780">arXiv</a> · <a href="https://github.com/srijitakarmakar/hand-bias-gaze">Code and data</a>'
+      - 'Madinei, P.<sup>*</sup>, <b>Karmakar, S.<sup>*</sup></b>, Cohen Hoffing, R., Gervits, F., &amp; Eckstein, M. P. (2026). IRIS: Intent resolution via inference-time saccades for open-ended VQA in large vision-language models. <i>arXiv</i>. <a href="https://arxiv.org/abs/2602.16138">arXiv</a> · <a href="https://github.com/pmadinei/IRIS-Study">Code</a>'
+  - heading: Peer-reviewed articles
+    items:
+      - '<b>Karmakar, S.</b>, Das, S., &amp; Das, K. (2026). Visual exposure to masked faces benefits personally familiar but not famous face recognition. <i>Frontiers in Psychology, 17</i>, 1671509. <a href="https://doi.org/10.3389/fpsyg.2026.1671509">Paper</a> · <a href="https://doi.org/10.5281/zenodo.15765139">Data</a>'
+      - '<b>Karmakar, S.</b>, &amp; Eckstein, M. P. (2025). The psychophysics of dynamic gaze-following saccades during search. <i>Journal of Vision, 25</i>(14), 14. <a href="https://doi.org/10.1167/jov.25.14.14">Paper</a>'
+      - 'Dasgupta, D., Banerjee, A., Dutta, A., Mitra, S., Banerjee, D., Karar, R., <b>Karmakar, S.</b>, Bhattacharya, A., Ghosh, S., Bhattacharjee, P., &amp; Paul, M. (2025). Decoding food solicitation techniques applied by free-ranging Hanuman langurs residing in an urban habitat. <i>Animal Cognition, 28</i>(1), 25. <a href="https://doi.org/10.1007/s10071-024-01925-y">Paper</a>'
+      - 'Klein, D. S., <b>Karmakar, S.</b>, Jonnalagadda, A., Abbey, C. K., &amp; Eckstein, M. P. (2024). Greater benefits of deep learning-based computer-aided detection systems for finding small signals in 3D volumetric medical images. <i>Journal of Medical Imaging, 11</i>(4), 045501. <a href="https://doi.org/10.1117/1.JMI.11.4.045501">Paper</a>'
+      - 'Dasgupta, D., Banerjee, A., Karar, R., Banerjee, D., Mitra, S., Sardar, P., <b>Karmakar, S.</b>, Bhattacharya, A., Ghosh, S., Bhattacharjee, P., &amp; Paul, M. (2021). Altered food habits? Understanding the feeding preference of free-ranging gray langurs within an urban settlement. <i>Frontiers in Psychology, 12</i>, 649027. <a href="https://doi.org/10.3389/fpsyg.2021.649027">Paper</a>'
 
 # social links
 github_username:  srijitakarmakar
@@ -163,9 +188,9 @@ show_author_project_details: true
 
 
 # pagination of posts
-paginate: 4
-per_page: 4
-paginate_path: "/blog/page/:num/"
+#paginate: 4
+#per_page: 4
+#paginate_path: "/blog/page/:num/"
 
 # minify
 # compress_html:
@@ -214,5 +239,18 @@ exclude:
   - vendor/cache/
   - vendor/gems/
   - vendor/ruby/
+  # unused template pages (kept in the repo, not published)
+  - blog/
+  - categories/
+  - gallery/
+  - shop.md
+  - contact.md
+  - sponsors.md
+  - styleguide.md
+  - install.md
+  - admin/
+  - screenshot.png
+  - screenshot2.png
+  - screenshots/
 
 destination: ./build

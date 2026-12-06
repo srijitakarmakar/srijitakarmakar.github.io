@@ -119,6 +119,17 @@ layout: default
       <h1 class="card-title">About</h1>
       <p>{{ site.author_bio }}</p>
     </div>
+    {% endif %} {% if site.author_publications %}
+    <div class="card" id="publications">
+      <h1 class="card-title">Publications</h1>
+      {% if site.author_publications_note %}<p><small>{{ site.author_publications_note }} · Full list on <a href="{{ site.author_scholar_url }}">Google Scholar</a></small></p>{% endif %}
+      {% for group in site.author_publications %}
+      <h4 class="experience-title">{{ group.heading }}</h4>
+      <ul>
+        {% for item in group.items %}<li><p>{{ item }}</p></li>{% endfor %}
+      </ul>
+      {% endfor %}
+    </div>
     {% endif %} {% if site.show_author_project_details == true %}
     <div id="author_projects" class="card">
       <h1 class="card-title">Projects</h1>
@@ -140,11 +151,13 @@ layout: default
           <h4 class="experience-title">{{ project.project_title }}</h4>
           <h6 class="experience-info">{{ project.project_info}}</h6>
           <p class="experience-desc">{{ project.project_description }}</p>
+          {% if project.project_url %}
           <p>
             <a class="project-link" href="{{project.project_url}}"
-              >{{ project.project_url}}</a
+              >{% if project.project_url_label %}{{ project.project_url_label }}{% else %}Link{% endif %}</a
             >
           </p>
+          {% endif %}
         </div>
       </div>
       <br />
