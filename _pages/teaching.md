@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: Teaching & Mentoring
-description: Teaching, mentoring and outreach.
+_styles: ".post-header { display: none; }"
 nav: true
 nav_order: 4
 ---
