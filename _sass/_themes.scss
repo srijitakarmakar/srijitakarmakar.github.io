@@ -206,3 +206,14 @@ html[data-theme-setting="light"] {
 #light-toggle:hover .fa-half-sun-moon::after {
   color: var(--global-theme-color);
 }
+
+/* Site overrides (srijitakarmakar) -------------------------------------------- */
+/* Publication year headings: the default divider colour is too faint in both modes. */
+html .publications h2.bibliography {
+  color: var(--global-text-color-light);
+}
+/* Text under the profile photo: use the body font instead of monospace. */
+html .profile .more-info {
+  font-family: inherit;
+  color: var(--global-text-color-light);
+}
