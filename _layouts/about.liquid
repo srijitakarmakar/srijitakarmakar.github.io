@@ -64,6 +64,16 @@ layout: default
       {% include selected_papers.liquid %}
     {% endif %}
 
+    <!-- Awards (site addition: list comes from `awards:` in _pages/about.md) -->
+    {% if page.awards %}
+      <h2>Awards</h2>
+      <ul>
+        {% for award in page.awards %}
+          <li>{{ award }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+
     <!-- Social -->
     {% if page.social %}
       <div class="social">
