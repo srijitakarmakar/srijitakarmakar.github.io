@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: PhD student, <a href='https://viu.psych.ucsb.edu/'>Vision and Image Understanding Lab</a>, University of California, Santa Barbara
 
@@ -32,3 +32,11 @@ I study how we follow other people's gaze, and whether AI systems do the same. U
 Previously, I studied face perception with [Prof. Koel Das](https://www.iiserkol.ac.in/web/en/people/faculty/dms/koel-das/) at the [Neuro Lab](https://www.iiserkol.ac.in/~neuro.lab/), IISER Kolkata, India.
 
 When I am not doing vision science, you would probably find me writing poetry, playing my guitar, watching obscure films, or trekking in the Himalayas.
+
+### Awards
+
+- FoVea Travel and Networking Award, Vision Sciences Society (2026)
+- Grad Slam Preliminary Round Runner-Up Prize, UCSB Graduate Division (2025)
+- Nominee, Excellence in Teaching Award, UCSB Graduate Students Association (2025)
+- UGC-NET Junior Research Fellowship, Government of India (99.44 percentile, 2022)
+- DST-INSPIRE Scholarship, Government of India (2017)

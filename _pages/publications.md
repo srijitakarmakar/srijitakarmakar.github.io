@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description: "* Equal contribution. Also on <a href='https://scholar.google.com/citations?user=ob_lTSsAAAAJ'>Google Scholar</a>."
 nav: true
 nav_order: 2
