@@ -35,13 +35,8 @@ I mentor 2–3 undergraduates a year who are interested in graduate study, guidi
 
 ## Science Communication
 
-**UCSB Grad Slam** (Mar 2025)
-
-"Seeing through others' eyes: What can your gaze reveal?" A three-minute talk on my research for a general audience; runner-up in the preliminary round.
-
-**Invited lecture (resource person)**, Chandernagore College, West Bengal, India (Dec 2023)
-
-"Artificial Intelligence: Brief History, Current Concerns, and the Future," a talk on AI for faculty and students.
+- **UCSB Grad Slam** (Mar 2025). "Seeing through others' eyes: What can your gaze reveal?" A three-minute talk on my research for a general audience; runner-up in the preliminary round.
+- **Invited lecture (resource person)**, Chandernagore College, West Bengal, India (Dec 2023). "Artificial Intelligence: Brief History, Current Concerns, and the Future," a talk on AI for faculty and students.
 
 ## Outreach
 
