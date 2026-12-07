@@ -35,6 +35,10 @@ I mentor 2–3 undergraduates a year who are interested in graduate study, guidi
 
 ## Outreach
 
+**Invited public lecture**, Chandernagore College, West Bengal, India (Dec 2023)
+
+"Artificial Intelligence: Brief History, Current Concerns, and the Future," a general-audience talk on AI.
+
 **Community Science Educator**, [Ek Pehal](https://sites.google.com/site/ekpehal2015/), IISER Kolkata (2018–2020)
 
 Taught science and mathematics to children from neighbouring underserved communities through a student-led outreach initiative.
