@@ -4,7 +4,7 @@ permalink: /teaching/
 title: Teaching & Mentoring
 _styles: ".post-header { display: none; }"
 nav: true
-nav_order: 5
+nav_order: 4
 ---
 
 ## Teaching
