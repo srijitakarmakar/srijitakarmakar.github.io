@@ -17,17 +17,14 @@ nav_order: 2
 
 </div>
 
-## Talks
+## Presentations
 
-- **Karmakar, S.** Seeing through others' eyes: What can your gaze reveal? _UCSB Grad Slam_ (Preliminary Round; Runner-Up), Santa Barbara, CA. Mar 2025.
-- **Karmakar, S.**, & Eckstein, M. P. Effect of peripheral information on gaze-following strategies. _Gordon Research Seminar on Eye Movements_, South Hadley, MA. Jul 2023.
-
-## Selected Posters
-
-- **Karmakar, S.**, & Eckstein, M. P. Influence of scene context on eye movements during gaze perception. _Vision Sciences Society (VSS)_, St. Pete Beach, FL. May 2026.
-- Shehabi, S., **Karmakar, S.**, & Eckstein, M. P. Covert vs. overt spatial attention effects on scene comprehension. _Vision Sciences Society (VSS)_, St. Pete Beach, FL. May 2026.
-- **Karmakar, S.**, & Eckstein, M. P. Temporal dynamics of peripheral information use during covert and overt search with dynamic gaze cues. _Gordon Research Conference on Eye Movements_, South Hadley, MA. Jul 2025.
-- **Karmakar, S.**, & Eckstein, M. P. The time course of foveal and peripheral information integration during dynamic gaze-cueing. _Vision Sciences Society (VSS)_, St. Pete Beach, FL. May 2025. [Abstract](https://doi.org/10.1167/jov.25.9.2034)
-- **Karmakar, S.**, & Eckstein, M. P. Anticipatory orienting of covert attention with dynamic gaze cueing. _Vision Sciences Society (VSS)_, St. Pete Beach, FL. May 2024. [Abstract](https://doi.org/10.1167/jov.24.10.751)
-- **Karmakar, S.**, & Eckstein, M. P. Effect of peripheral information on gaze-following strategies. _Gordon Research Conference on Eye Movements_, South Hadley, MA. Jul 2023.
-- **Karmakar, S.**, & Das, K. Does visual experience with face masks aid face recognition during the COVID-19 pandemic? _Vision Sciences Society (VSS)_, St. Pete Beach, FL. May 2022. [Abstract](https://doi.org/10.1167/jov.22.14.3243)
+- <span class="text-muted">[Poster]</span> **Karmakar, S.**, & Eckstein, M. P. Influence of scene context on eye movements during gaze perception. _Vision Sciences Society (VSS)_, St. Pete Beach, FL. May 2026.
+- <span class="text-muted">[Poster]</span> Shehabi, S., **Karmakar, S.**, & Eckstein, M. P. Covert vs. overt spatial attention effects on scene comprehension. _Vision Sciences Society (VSS)_, St. Pete Beach, FL. May 2026.
+- <span class="text-muted">[Poster]</span> **Karmakar, S.**, & Eckstein, M. P. Temporal dynamics of peripheral information use during covert and overt search with dynamic gaze cues. _Gordon Research Conference on Eye Movements_, South Hadley, MA. Jul 2025.
+- <span class="text-muted">[Poster]</span> **Karmakar, S.**, & Eckstein, M. P. The time course of foveal and peripheral information integration during dynamic gaze-cueing. _Vision Sciences Society (VSS)_, St. Pete Beach, FL. May 2025. [Abstract](https://doi.org/10.1167/jov.25.9.2034)
+- <span class="text-muted">[Talk]</span> **Karmakar, S.** Seeing through others' eyes: What can your gaze reveal? _UCSB Grad Slam_ (Preliminary Round; Runner-Up), Santa Barbara, CA. Mar 2025.
+- <span class="text-muted">[Poster]</span> **Karmakar, S.**, & Eckstein, M. P. Anticipatory orienting of covert attention with dynamic gaze cueing. _Vision Sciences Society (VSS)_, St. Pete Beach, FL. May 2024. [Abstract](https://doi.org/10.1167/jov.24.10.751)
+- <span class="text-muted">[Talk]</span> **Karmakar, S.**, & Eckstein, M. P. Effect of peripheral information on gaze-following strategies. _Gordon Research Seminar on Eye Movements_, South Hadley, MA. Jul 2023.
+- <span class="text-muted">[Poster]</span> **Karmakar, S.**, & Eckstein, M. P. Effect of peripheral information on gaze-following strategies. _Gordon Research Conference on Eye Movements_, South Hadley, MA. Jul 2023.
+- <span class="text-muted">[Poster]</span> **Karmakar, S.**, & Das, K. Does visual experience with face masks aid face recognition during the COVID-19 pandemic? _Vision Sciences Society (VSS)_, St. Pete Beach, FL. May 2022. [Abstract](https://doi.org/10.1167/jov.22.14.3243)
