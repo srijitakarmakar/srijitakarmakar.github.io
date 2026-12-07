@@ -20,4 +20,6 @@ A training-free approach that uses a person's eye movements in real time to reso
 
 With Parsa Madinei (equal contribution), Russell Cohen Hoffing, Felix Gervits and Miguel Eckstein, in collaboration with the DEVCOM Army Research Laboratory. [arXiv preprint](https://arxiv.org/abs/2602.16138) · [Code](https://github.com/pmadinei/IRIS-Study)
 
+**Patent pending:** the University of California has filed a U.S. provisional patent application for this method (2026).
+
 <small>Card image: figure from the paper (CC BY 4.0).</small>
