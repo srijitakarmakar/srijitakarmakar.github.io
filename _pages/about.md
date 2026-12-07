@@ -51,8 +51,8 @@ I use eye tracking, psychophysics and computational modeling to study three conn
   </div>
   <div class="col-md-4 mb-3">
     <div style="border-left: 3px solid var(--global-theme-color); padding-left: 0.75rem; height: 100%;">
-      <div style="font-weight: 600; color: var(--global-theme-color);">Do AI models see it the same way?</div>
-      <div style="font-size: 0.92rem;">Comparing human judgments with gaze target estimation models and vision-language models, and finding where models take shortcuts that humans do not. <a href="{{ '/projects/1_hand_bias/' | relative_url }}">Hand bias in gaze models&nbsp;&rarr;</a></div>
+      <div style="font-weight: 600; color: var(--global-theme-color);">Humans and AI models</div>
+      <div style="font-size: 0.92rem;">Comparing human judgments with gaze target estimation models and vision-language models, finding where models take shortcuts that humans do not, and testing whether human-like gaze following emerges in deep networks trained to understand dynamic scenes. <a href="{{ '/projects/1_hand_bias/' | relative_url }}">Hand bias in gaze models&nbsp;&rarr;</a></div>
     </div>
   </div>
   <div class="col-md-4 mb-3">
