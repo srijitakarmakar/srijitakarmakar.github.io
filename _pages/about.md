@@ -34,7 +34,7 @@ awards:
 
 I am a PhD student working with [Prof. Miguel Eckstein](https://viu.psych.ucsb.edu/people/miguel-eckstein) at the [Vision and Image Understanding (VIU) Lab](https://viu.psych.ucsb.edu/), Department of Psychological and Brain Sciences, UC Santa Barbara.
 
-Using eye tracking, psychophysics and computational modeling, I investigate how humans use gaze cues, foveal and peripheral information, and scene context to infer where others are looking in dynamic, naturalistic scenes. I then compare human judgments with gaze target estimation models and vision-language models, asking where models succeed, where they take shortcuts that humans do not, and how human gaze can make AI assistants more helpful. Through a collaboration with the DEVCOM Army Research Laboratory, I also study eye gaze as a signal for vision-language models.
+Using eye tracking, psychophysics and computational modeling, I investigate how humans use gaze cues, foveal and peripheral information, and scene context to infer where others are looking in dynamic, naturalistic scenes. I then compare human judgments with gaze target estimation models and vision-language models, asking where models succeed and where they take shortcuts that humans do not. Through a collaboration with the DEVCOM Army Research Laboratory, I also study eye gaze as a signal for vision-language models.
 
 Previously, I studied face perception with [Prof. Koel Das](https://www.iiserkol.ac.in/web/faculty-details/koel-das) at the [Neuro Lab](https://www.iiserkol.ac.in/~neuro.lab/), IISER Kolkata, India.
 
