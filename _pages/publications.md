@@ -19,7 +19,7 @@ nav_order: 2
 
 ## Patents
 
-- Eckstein, M. P., Madinei, P., & **Karmakar, S.** IRIS: Intent resolution via inference-time saccades. A method to use eye tracking data and provide it to a visual language model to resolve ambiguities in human/AI interactions. U.S. Provisional Patent Application, filed 2026 (UC Case No. UC-2026-815-1). _Patent pending._ [Project]({{ '/projects/2_iris/' | relative_url }})
+- Madinei, P., **Karmakar, S.**, Cohen Hoffing, R., Gervits, F., & Eckstein, M. P. IRIS: Intent resolution via inference-time saccades. A method to use eye tracking data and provide it to a visual language model to resolve ambiguities in human/AI interactions. U.S. Provisional Patent Application, filed 2026 (UC Case No. UC-2026-815-1). _Patent pending._ [Project]({{ '/projects/2_iris/' | relative_url }})
 
 ## Presentations
 
