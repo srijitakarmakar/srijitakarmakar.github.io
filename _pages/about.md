@@ -38,4 +38,4 @@ Using eye tracking, psychophysics and computational modeling, I investigate how 
 
 Previously, I studied face perception with [Prof. Koel Das](https://www.iiserkol.ac.in/web/faculty-details/koel-das) at the [Neuro Lab](https://www.iiserkol.ac.in/~neuro.lab/), IISER Kolkata, India.
 
-When I am not doing vision science, you would probably find me writing poetry, playing my guitar, watching obscure films, or trekking in the Himalayas.
+When I am not doing vision science, you would probably find me writing [poetry](https://afterninetrees.wordpress.com/), playing my guitar, watching obscure films, or trekking in the Himalayas.
