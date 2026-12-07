@@ -4,7 +4,7 @@ permalink: /teaching/
 title: Teaching & Mentoring
 _styles: ".post-header { display: none; }"
 nav: true
-nav_order: 4
+nav_order: 5
 ---
 
 ## Teaching
@@ -33,11 +33,17 @@ Student evaluations in PSY129L were 4.9–5.0 / 5 on all TA items (department me
 
 I mentor 2–3 undergraduates a year who are interested in graduate study, guiding research development and application preparation.
 
-## Outreach
+## Science Communication
+
+**UCSB Grad Slam** (Mar 2025)
+
+"Seeing through others' eyes: What can your gaze reveal?" A three-minute talk on my research for a general audience; runner-up in the preliminary round.
 
 **Invited public lecture**, Chandernagore College, West Bengal, India (Dec 2023)
 
 "Artificial Intelligence: Brief History, Current Concerns, and the Future," a general-audience talk on AI.
+
+## Outreach
 
 **Community Science Educator**, [Ek Pehal](https://sites.google.com/site/ekpehal2015/), IISER Kolkata (2018–2020)
 
