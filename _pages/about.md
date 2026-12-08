@@ -32,7 +32,7 @@ awards:
 
 **I study how people work out where others are looking, whether AI models do it the same way, and how human gaze can make AI assistants more helpful.**
 
-I am a PhD student working with [Prof. Miguel Eckstein](https://viu.psych.ucsb.edu/people/miguel-eckstein) at the [Vision and Image Understanding (VIU) Lab](https://viu.psych.ucsb.edu/), Department of Psychological and Brain Sciences, UC Santa Barbara.
+I am a fifth-year PhD candidate working with [Prof. Miguel Eckstein](https://viu.psych.ucsb.edu/people/miguel-eckstein) at the [Vision and Image Understanding (VIU) Lab](https://viu.psych.ucsb.edu/), Department of Psychological and Brain Sciences, UC Santa Barbara.
 
 Previously, I studied face perception with [Prof. Koel Das](https://www.iiserkol.ac.in/web/faculty-details/koel-das) at the [Neuro Lab](https://www.iiserkol.ac.in/~neuro.lab/), IISER Kolkata, India.
 
