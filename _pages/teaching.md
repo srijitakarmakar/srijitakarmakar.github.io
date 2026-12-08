@@ -11,7 +11,7 @@ nav_order: 4
 
 **Graduate Teaching Assistant**, Psychological & Brain Sciences, UC Santa Barbara (2022–present)
 
-Nine quarters across five courses. I lead weekly discussion and lab sections, hold office hours, develop quiz materials, and grade laboratory reports.
+Nine quarters across five courses. I lead weekly discussion and lab sections, hold office hours, develop quiz materials, grade laboratory reports, and provide structured feedback.
 
 - **PSY10B Statistics**, Lead TA (coordinated a team of five TAs)
 - **PSY129L Lab in Perception** (3 quarters)
@@ -27,7 +27,7 @@ Student evaluations in PSY129L were 4.9–5.0 / 5 on all TA items (department me
 
 - **Bridge Scholars Program** (2025–2026). Supervised two undergraduate scholars in eye-tracking methods, data analysis and human–AI model comparisons, in a program supporting first-generation and historically underrepresented students.
 - **Senior thesis** (2024–2025). Supervised a thesis on gaze-cue perception with and without context in humans and vision-language models. The student presented the work at URCA and was admitted to the Master of Social Welfare program at UCLA.
-- **PSY99/199 research assistants** (2022–present). I train 4–12 undergraduates per quarter in psychophysics, eye-tracking and EEG data collection, teach MATLAB and Python, and lead coding and journal discussions. Mentees have gone on to research fellowships (CIRM COMPASS) and awards (Thomas Moore Storke Award for Excellence).
+- **PSY99/199 research assistants** (2022–present). I train 4–12 undergraduates per quarter in psychophysics, eye-tracking and EEG data collection, lead MATLAB and Python coding tutorials and journal club sessions, and lecture on attention, eye movements and EEG. Mentees have gone on to research fellowships (CIRM COMPASS) and awards (Thomas Moore Storke Award for Excellence).
 
 **Access Grads Mentor**, Psychological & Brain Sciences, UC Santa Barbara (2023–present)
 
