@@ -24,6 +24,7 @@ latest_posts:
 
 awards:
   - "FoVea Travel and Networking Award, Vision Sciences Society (2026)"
+  - "Nominee, Fiona and Michael Goodchild Graduate Mentoring Award, UC Santa Barbara (2026)"
   - "Grad Slam Preliminary Round Runner-Up Prize, UCSB Graduate Division (2025)"
   - "Nominee, Excellence in Teaching Award, UCSB Graduate Students Association (2025)"
   - "UGC-NET Junior Research Fellowship, Government of India (99.44 percentile, 2022)"
