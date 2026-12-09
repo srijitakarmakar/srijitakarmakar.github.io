@@ -9,6 +9,7 @@
     >
       <table class="table table-sm table-borderless">
         {% assign news = site.news | reverse %}
+        {% if include.limit %}{% assign news = news | where_exp: 'item', 'item.archive_only != true' %}{% endif %}  {%- comment -%} archive_only items show on /news/ but not on the home page {%- endcomment -%}
         {% if include.limit and page.announcements.limit %}
           {% assign news_limit = page.announcements.limit %}
         {% else %}

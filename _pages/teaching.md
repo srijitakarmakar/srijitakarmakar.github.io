@@ -9,8 +9,7 @@ nav_order: 4
 
 ## Teaching
 
-**Graduate Teaching Assistant**, Psychological & Brain Sciences, UC Santa Barbara (2022–present)
-
+**Graduate Teaching Assistant**, Psychological & Brain Sciences, UC Santa Barbara (2022–present)<br>
 Nine quarters across five courses. I lead weekly discussion and lab sections, hold office hours, develop quiz materials, grade laboratory reports, and provide structured feedback.
 
 - **PSY10B Statistics**, Lead TA (coordinated a team of five TAs)
@@ -37,8 +36,7 @@ From anonymous student evaluations:
 - **Senior thesis** (2024–2025). Supervised a thesis on gaze-cue perception with and without context in humans and vision-language models. The student presented the work at URCA and was admitted to the Master of Social Welfare program at UCLA.
 - **PSY99/199 research assistants** (2022–present). I train 4–12 undergraduates per quarter in psychophysics, eye-tracking and EEG data collection, lead MATLAB and Python coding tutorials and a weekly journal club with undergraduate presenters, and lecture on attention, eye movements and EEG. Mentees have gone on to research fellowships (CIRM COMPASS) and awards (Thomas Moore Storke Award for Excellence).
 
-**Access Grads Mentor**, Psychological & Brain Sciences, UC Santa Barbara (2023–present)
-
+**Access Grads Mentor**, Psychological & Brain Sciences, UC Santa Barbara (2023–present)<br>
 I mentor 2–3 undergraduates a year who are interested in graduate study, guiding research development and application preparation. Mentees have secured campus positions and internships and gone on to master's and professional programs.
 
 ## Science Communication
@@ -48,6 +46,5 @@ I mentor 2–3 undergraduates a year who are interested in graduate study, guidi
 
 ## Outreach
 
-**Community Science Educator**, [Ek Pehal](https://sites.google.com/site/ekpehal2015/), IISER Kolkata (2018–2020)
-
+**Community Science Educator**, [Ek Pehal](https://sites.google.com/site/ekpehal2015/), IISER Kolkata (2018–2020)<br>
 Taught science and mathematics to children from neighbouring underserved communities through a student-led outreach initiative.
